@@ -116,3 +116,8 @@ All 11 failed tests are **expected failures**. They check the correct behaviour 
 | TC-13 | Login time depends on network speed, so the test would be unstable |
 | TC-32 | The browser context menu ("Open link in new tab") cannot be controlled by Selenium |
 | TC-54 – TC-56 | Dynamic Catalog – tested manually |
+
+
+## Note
+
+Tests are run in Mozilla Firefox. Test data is stored in the "Users" sheet of the Excel file.
