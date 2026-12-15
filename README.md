@@ -2,7 +2,7 @@
 
 Final project: manual and automated UI testing of the web application [Sauce Demo](https://www.saucedemo.com/).
 
-**Author:** Andjela Pavlovic
+**Author:** Andjela Djoric
 
 ## Project overview
 
